@@ -1,0 +1,27 @@
+<?xml version='1.0' ?>
+<Pandoc api-version="1,23,1">
+<meta>
+<entry key="dc.created">
+<MetaInlines>2025-10-22</MetaInlines>
+</entry>
+<entry key="description">
+<MetaInlines>index redirect</MetaInlines>
+</entry>
+<entry key="generator">
+<MetaInlines>javadoc/IndexRedirectWriter</MetaInlines>
+</entry>
+<entry key="lang">
+<MetaInlines>es</MetaInlines>
+</entry>
+<entry key="title">
+<MetaInlines>Generated Documentation (Untitled)</MetaInlines>
+</entry>
+<entry key="viewport">
+<MetaInlines>width=device-width, initial-scale=1</MetaInlines>
+</entry>
+</meta>
+<blocks>
+<Para>JavaScript is disabled on your browser.</Para>
+<Para><Link href="package-summary.html">package-summary.html</Link></Para>
+</blocks>
+</Pandoc>
